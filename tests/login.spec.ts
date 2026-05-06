@@ -36,7 +36,7 @@ test('Login test to ContactManager', async({page}) => {
     loginAndLogout.logOutXCenter(page);
 });
 
-const testParameters = [
+const accountNumbers = [
     '3231153839',
     '2769949055',
     '3265653666',
@@ -48,7 +48,7 @@ const testParameters = [
     '5214487899'
 ];
 
-for(const accountNumber of testParameters){
+for(const accountNumber of accountNumbers){
 
     test(`Login test to PolicyCenter ${accountNumber}`, async({page}) => {
         const title = await loginAndLogout.loginToXCenter(page, Eenv.DEV, EGWapps.PolicyCenter);
